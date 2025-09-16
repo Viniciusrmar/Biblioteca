@@ -1,8 +1,6 @@
+package Biblioteca_TDEPOO;
+
 import java.util.ArrayList;
-import java.util.ArrayList;
-import Biblioteca.Livro;
-import Biblioteca.Usuario;
-import Biblioteca.Emprestimo;
 
 public class Biblioteca {
     private ArrayList<Livro> livros = new ArrayList<>();
@@ -69,8 +67,14 @@ public class Biblioteca {
 
     public void listarEmprestimosAtivos() {
         System.out.println("\n Empréstimos Ativos:");
-        for (Emprestimo e : emprestimos) 
-            if (e.getUsuario().getId().equals(idUsuario)) System.out.println(e);
+        for (Emprestimo e : emprestimos)
+            if (e.isAtivo()) System.out.println(e);
+    }
+
+    public void listarEmprestimosAtivos(String idUsuario) {
+        System.out.println("\n Empréstimos Ativos do Usuário:");
+        for (Emprestimo e : emprestimos)
+            if (e.getUsuario().getId().equals(idUsuario) && e.isAtivo()) System.out.println(e);
     }
 
     public void historicoUsuario(String idUsuario) {

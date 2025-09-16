@@ -1,8 +1,7 @@
+package Biblioteca_TDEPOO;
+
 import java.util.LinkedList;
 import java.util.Queue;
-import java.util.Queue;
-import java.util.LinkedList;
-import Biblioteca.Usuario;
 
 public class Livro {
     private String titulo;

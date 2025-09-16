@@ -1,4 +1,6 @@
-public abstract class Usuario {
+package Biblioteca_TDEPOO;
+
+public class Usuario {
     private String nome;
     private String id;
 
@@ -10,10 +12,7 @@ public abstract class Usuario {
     public String getNome() { return nome; }
     public String getId() { return id; }
 
-    public abstract int getPrazoDevolucao(); // Em dias
-
-    @Override
-    public String toString() {
-        return nome + " (ID: " + id + ")";
+    public int getPrazoDevolucao() {
+        return 14; // padrão: 14 dias
     }
 }

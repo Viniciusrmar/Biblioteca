@@ -1,11 +1,11 @@
+package Biblioteca_TDEPOO;
+
 import java.time.LocalDate;
-import Biblioteca.Livro;
-import Biblioteca.Usuario;
 
 public class Emprestimo {
     private Livro livro;
     private Usuario usuario;
-    private LocalDate dataEmpretimo;
+    private LocalDate dataEmprestimo;
     private LocalDate dataDevolucao;
     private boolean ativo;
 
